@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-06T22:41:07.254352+00:00",
+  "updated_at": "2026-12-07T04:04:40.020514+00:00",
   "configured_markets": 95,
   "loaded_markets": 95,
   "errors": [],
@@ -3979,6 +3979,12 @@
       "url": "https://dana100nl.com/draw-history?m=2753",
       "rows": [
         {
+          "date": "2026-12-07",
+          "period": "DET-709",
+          "code": "DET",
+          "number": "3534"
+        },
+        {
           "date": "2026-12-06",
           "period": "DET-708",
           "code": "DET",
@@ -4091,12 +4097,6 @@
           "period": "DET-690",
           "code": "DET",
           "number": "9180"
-        },
-        {
-          "date": "2026-11-17",
-          "period": "DET-689",
-          "code": "DET",
-          "number": "1046"
         }
       ]
     },
@@ -4106,6 +4106,12 @@
       "name": "Result Togel - Pasaran HAWAII Terbaru - DANA100",
       "url": "https://dana100nl.com/draw-history?m=2754",
       "rows": [
+        {
+          "date": "2026-12-07",
+          "period": "HWI-709",
+          "code": "HWI",
+          "number": "8408"
+        },
         {
           "date": "2026-12-06",
           "period": "HWI-708",
@@ -4219,12 +4225,6 @@
           "period": "HWI-690",
           "code": "HWI",
           "number": "9933"
-        },
-        {
-          "date": "2026-11-17",
-          "period": "HWI-689",
-          "code": "HWI",
-          "number": "0827"
         }
       ]
     },
@@ -4234,6 +4234,12 @@
       "name": "Result Togel - Pasaran GOLDCOAST Terbaru - DANA100",
       "url": "https://dana100nl.com/draw-history?m=2756",
       "rows": [
+        {
+          "date": "2026-12-07",
+          "period": "GDC-709",
+          "code": "GDC",
+          "number": "7099"
+        },
         {
           "date": "2026-12-06",
           "period": "GDC-708",
@@ -4347,12 +4353,6 @@
           "period": "GDC-690",
           "code": "GDC",
           "number": "9030"
-        },
-        {
-          "date": "2026-11-17",
-          "period": "GDC-689",
-          "code": "GDC",
-          "number": "1087"
         }
       ]
     },
@@ -4362,6 +4362,12 @@
       "name": "Result Togel - Pasaran GEORGIA EVE Terbaru - DANA100",
       "url": "https://dana100nl.com/draw-history?m=2757",
       "rows": [
+        {
+          "date": "2026-12-07",
+          "period": "GEOE-708",
+          "code": "GEOE",
+          "number": "7559"
+        },
         {
           "date": "2026-12-06",
           "period": "GEOE-707",
@@ -4475,12 +4481,6 @@
           "period": "GEOE-689",
           "code": "GEOE",
           "number": "2514"
-        },
-        {
-          "date": "2026-11-17",
-          "period": "GEOE-688",
-          "code": "GEOE",
-          "number": "5131"
         }
       ]
     },
@@ -4490,6 +4490,12 @@
       "name": "Result Togel - Pasaran OREGON 2 Terbaru - DANA100",
       "url": "https://dana100nl.com/draw-history?m=2759",
       "rows": [
+        {
+          "date": "2026-12-07",
+          "period": "OR2-708",
+          "code": "OR2",
+          "number": "6057"
+        },
         {
           "date": "2026-12-06",
           "period": "OR2-707",
@@ -4603,12 +4609,6 @@
           "period": "OR2-689",
           "code": "OR2",
           "number": "1995"
-        },
-        {
-          "date": "2026-11-17",
-          "period": "OR2-688",
-          "code": "OR2",
-          "number": "0552"
         }
       ]
     },
@@ -4747,6 +4747,12 @@
       "url": "https://dana100nl.com/draw-history?m=2762",
       "rows": [
         {
+          "date": "2026-12-07",
+          "period": "TENE-709",
+          "code": "TENE",
+          "number": "9439"
+        },
+        {
           "date": "2026-12-06",
           "period": "TENE-708",
           "code": "TENE",
@@ -4859,12 +4865,6 @@
           "period": "TENE-690",
           "code": "TENE",
           "number": "6545"
-        },
-        {
-          "date": "2026-11-17",
-          "period": "TENE-689",
-          "code": "TENE",
-          "number": "4001"
         }
       ]
     },
@@ -4874,6 +4874,12 @@
       "name": "Result Togel - Pasaran MICHIGAN EVE Terbaru - DANA100",
       "url": "https://dana100nl.com/draw-history?m=2763",
       "rows": [
+        {
+          "date": "2026-12-07",
+          "period": "MICE-709",
+          "code": "MICE",
+          "number": "8747"
+        },
         {
           "date": "2026-12-06",
           "period": "MICE-708",
@@ -4987,12 +4993,6 @@
           "period": "MICE-690",
           "code": "MICE",
           "number": "2976"
-        },
-        {
-          "date": "2026-11-17",
-          "period": "MICE-689",
-          "code": "MICE",
-          "number": "7747"
         }
       ]
     },
@@ -5002,6 +5002,12 @@
       "name": "Result Togel - Pasaran OHIO EVE Terbaru - DANA100",
       "url": "https://dana100nl.com/draw-history?m=2765",
       "rows": [
+        {
+          "date": "2026-12-07",
+          "period": "OHIE-709",
+          "code": "OHIE",
+          "number": "7453"
+        },
         {
           "date": "2026-12-06",
           "period": "OHIE-708",
@@ -5115,12 +5121,6 @@
           "period": "OHIE-690",
           "code": "OHIE",
           "number": "8724"
-        },
-        {
-          "date": "2026-11-17",
-          "period": "OHIE-689",
-          "code": "OHIE",
-          "number": "1261"
         }
       ]
     },
@@ -5130,6 +5130,12 @@
       "name": "Result Togel - Pasaran TOKYO Terbaru - DANA100",
       "url": "https://dana100nl.com/draw-history?m=2766",
       "rows": [
+        {
+          "date": "2026-12-07",
+          "period": "TKY-709",
+          "code": "TKY",
+          "number": "6394"
+        },
         {
           "date": "2026-12-06",
           "period": "TKY-708",
@@ -5243,12 +5249,6 @@
           "period": "TKY-690",
           "code": "TKY",
           "number": "8508"
-        },
-        {
-          "date": "2026-11-17",
-          "period": "TKY-689",
-          "code": "TKY",
-          "number": "3241"
         }
       ]
     },
@@ -5258,6 +5258,12 @@
       "name": "Result Togel - Pasaran DELAWARE NGT Terbaru - DANA100",
       "url": "https://dana100nl.com/draw-history?m=2767",
       "rows": [
+        {
+          "date": "2026-12-07",
+          "period": "DLWN-707",
+          "code": "DLWN",
+          "number": "8021"
+        },
         {
           "date": "2026-12-06",
           "period": "DLWN-706",
@@ -5371,12 +5377,6 @@
           "period": "DLWN-688",
           "code": "DLWN",
           "number": "2002"
-        },
-        {
-          "date": "2026-11-17",
-          "period": "DLWN-687",
-          "code": "DLWN",
-          "number": "5813"
         }
       ]
     },
@@ -5386,6 +5386,12 @@
       "name": "Result Togel - Pasaran MARYLAND EVE Terbaru - DANA100",
       "url": "https://dana100nl.com/draw-history?m=2769",
       "rows": [
+        {
+          "date": "2026-12-07",
+          "period": "MLE-708",
+          "code": "MLE",
+          "number": "8207"
+        },
         {
           "date": "2026-12-06",
           "period": "MLE-707",
@@ -5499,12 +5505,6 @@
           "period": "MLE-689",
           "code": "MLE",
           "number": "3474"
-        },
-        {
-          "date": "2026-11-17",
-          "period": "MLE-688",
-          "code": "MLE",
-          "number": "5760"
         }
       ]
     },
@@ -5514,6 +5514,12 @@
       "name": "Result Togel - Pasaran WASHINGTON EVE Terbaru - DANA100",
       "url": "https://dana100nl.com/draw-history?m=2770",
       "rows": [
+        {
+          "date": "2026-12-07",
+          "period": "WDE-708",
+          "code": "WDE",
+          "number": "2473"
+        },
         {
           "date": "2026-12-06",
           "period": "WDE-707",
@@ -5627,12 +5633,6 @@
           "period": "WDE-689",
           "code": "WDE",
           "number": "3983"
-        },
-        {
-          "date": "2026-11-17",
-          "period": "WDE-688",
-          "code": "WDE",
-          "number": "5765"
         }
       ]
     },
@@ -5642,6 +5642,12 @@
       "name": "Result Togel - Pasaran PAPUA Terbaru - DANA100",
       "url": "https://dana100nl.com/draw-history?m=2771",
       "rows": [
+        {
+          "date": "2026-12-07",
+          "period": "PP-708",
+          "code": "PP",
+          "number": "6771"
+        },
         {
           "date": "2026-12-06",
           "period": "PP-707",
@@ -5755,12 +5761,6 @@
           "period": "PP-689",
           "code": "PP",
           "number": "9531"
-        },
-        {
-          "date": "2026-11-17",
-          "period": "PP-688",
-          "code": "PP",
-          "number": "5035"
         }
       ]
     },
@@ -5770,6 +5770,12 @@
       "name": "Result Togel - Pasaran MEXICO Terbaru - DANA100",
       "url": "https://dana100nl.com/draw-history?m=2773",
       "rows": [
+        {
+          "date": "2026-12-07",
+          "period": "MXC-708",
+          "code": "MXC",
+          "number": "6383"
+        },
         {
           "date": "2026-12-06",
           "period": "MXC-707",
@@ -5883,12 +5889,6 @@
           "period": "MXC-689",
           "code": "MXC",
           "number": "4452"
-        },
-        {
-          "date": "2026-11-17",
-          "period": "MXC-688",
-          "code": "MXC",
-          "number": "6890"
         }
       ]
     },
@@ -5898,6 +5898,12 @@
       "name": "Result Togel - Pasaran FLORIDA EVE Terbaru - DANA100",
       "url": "https://dana100nl.com/draw-history?m=2775",
       "rows": [
+        {
+          "date": "2026-12-07",
+          "period": "FLRE-708",
+          "code": "FLRE",
+          "number": "1462"
+        },
         {
           "date": "2026-12-06",
           "period": "FLRE-707",
@@ -6011,12 +6017,6 @@
           "period": "FLRE-689",
           "code": "FLRE",
           "number": "7451"
-        },
-        {
-          "date": "2026-11-17",
-          "period": "FLRE-688",
-          "code": "FLRE",
-          "number": "0955"
         }
       ]
     },
@@ -6026,6 +6026,12 @@
       "name": "Result Togel - Pasaran SHENZHEN Terbaru - DANA100",
       "url": "https://dana100nl.com/draw-history?m=2776",
       "rows": [
+        {
+          "date": "2026-12-07",
+          "period": "SZ-708",
+          "code": "SZ",
+          "number": "3409"
+        },
         {
           "date": "2026-12-06",
           "period": "SZ-707",
@@ -6139,12 +6145,6 @@
           "period": "SZ-689",
           "code": "SZ",
           "number": "5721"
-        },
-        {
-          "date": "2026-11-17",
-          "period": "SZ-688",
-          "code": "SZ",
-          "number": "1691"
         }
       ]
     },
@@ -6154,6 +6154,12 @@
       "name": "Result Togel - Pasaran OREGON 3 Terbaru - DANA100",
       "url": "https://dana100nl.com/draw-history?m=2777",
       "rows": [
+        {
+          "date": "2026-12-07",
+          "period": "OR3-708",
+          "code": "OR3",
+          "number": "1895"
+        },
         {
           "date": "2026-12-06",
           "period": "OR3-707",
@@ -6267,12 +6273,6 @@
           "period": "OR3-689",
           "code": "OR3",
           "number": "4274"
-        },
-        {
-          "date": "2026-11-17",
-          "period": "OR3-688",
-          "code": "OR3",
-          "number": "8692"
         }
       ]
     },
@@ -6282,6 +6282,12 @@
       "name": "Result Togel - Pasaran MISSOURI EVE Terbaru - DANA100",
       "url": "https://dana100nl.com/draw-history?m=2779",
       "rows": [
+        {
+          "date": "2026-12-07",
+          "period": "MISE-708",
+          "code": "MISE",
+          "number": "8138"
+        },
         {
           "date": "2026-12-06",
           "period": "MISE-707",
@@ -6395,12 +6401,6 @@
           "period": "MISE-689",
           "code": "MISE",
           "number": "3515"
-        },
-        {
-          "date": "2026-11-17",
-          "period": "MISE-688",
-          "code": "MISE",
-          "number": "7522"
         }
       ]
     },
@@ -6410,6 +6410,12 @@
       "name": "Result Togel - Pasaran SHANGHAI Terbaru - DANA100",
       "url": "https://dana100nl.com/draw-history?m=2780",
       "rows": [
+        {
+          "date": "2026-12-07",
+          "period": "SHG-708",
+          "code": "SHG",
+          "number": "0645"
+        },
         {
           "date": "2026-12-06",
           "period": "SHG-707",
@@ -6523,12 +6529,6 @@
           "period": "SHG-689",
           "code": "SHG",
           "number": "6840"
-        },
-        {
-          "date": "2026-11-17",
-          "period": "SHG-688",
-          "code": "SHG",
-          "number": "6811"
         }
       ]
     },
@@ -6538,6 +6538,12 @@
       "name": "Result Togel - Pasaran TAIWANMOR Terbaru - DANA100",
       "url": "https://dana100nl.com/draw-history?m=2781",
       "rows": [
+        {
+          "date": "2026-12-07",
+          "period": "TWM-708",
+          "code": "TWM",
+          "number": "7854"
+        },
         {
           "date": "2026-12-06",
           "period": "TWM-707",
@@ -6651,12 +6657,6 @@
           "period": "TWM-689",
           "code": "TWM",
           "number": "9247"
-        },
-        {
-          "date": "2026-11-17",
-          "period": "TWM-688",
-          "code": "TWM",
-          "number": "3996"
         }
       ]
     },
@@ -6666,6 +6666,12 @@
       "name": "Result Togel - Pasaran NEW YORK EVE Terbaru - DANA100",
       "url": "https://dana100nl.com/draw-history?m=2783",
       "rows": [
+        {
+          "date": "2026-12-07",
+          "period": "NYE-708",
+          "code": "NYE",
+          "number": "8104"
+        },
         {
           "date": "2026-12-06",
           "period": "NYE-707",
@@ -6779,12 +6785,6 @@
           "period": "NYE-689",
           "code": "NYE",
           "number": "0813"
-        },
-        {
-          "date": "2026-11-17",
-          "period": "NYE-688",
-          "code": "NYE",
-          "number": "2121"
         }
       ]
     },
@@ -6794,6 +6794,12 @@
       "name": "Result Togel - Pasaran ILLINOIS EVE Terbaru - DANA100",
       "url": "https://dana100nl.com/draw-history?m=2785",
       "rows": [
+        {
+          "date": "2026-12-07",
+          "period": "ILE-708",
+          "code": "ILE",
+          "number": "5518"
+        },
         {
           "date": "2026-12-06",
           "period": "ILE-707",
@@ -6907,12 +6913,6 @@
           "period": "ILE-689",
           "code": "ILE",
           "number": "3276"
-        },
-        {
-          "date": "2026-11-17",
-          "period": "ILE-688",
-          "code": "ILE",
-          "number": "1472"
         }
       ]
     },
@@ -6922,6 +6922,12 @@
       "name": "Result Togel - Pasaran NEW JERSEY EVE Terbaru - DANA100",
       "url": "https://dana100nl.com/draw-history?m=2786",
       "rows": [
+        {
+          "date": "2026-12-07",
+          "period": "NJE-707",
+          "code": "NJE",
+          "number": "1847"
+        },
         {
           "date": "2026-12-06",
           "period": "NJE-706",
@@ -7035,12 +7041,6 @@
           "period": "NJE-688",
           "code": "NJE",
           "number": "8890"
-        },
-        {
-          "date": "2026-11-17",
-          "period": "NJE-687",
-          "code": "NJE",
-          "number": "6142"
         }
       ]
     },
