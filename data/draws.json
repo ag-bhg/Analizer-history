@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T20:32:22.431540+00:00",
+  "updated_at": "2026-12-21T00:15:49.207096+00:00",
   "configured_markets": 95,
   "loaded_markets": 95,
   "errors": [],
@@ -3467,6 +3467,12 @@
       "url": "https://dana100nl.com/draw-history?m=2747",
       "rows": [
         {
+          "date": "2026-12-21",
+          "period": "YSLM-723",
+          "code": "YSLM",
+          "number": "8598"
+        },
+        {
           "date": "2026-12-20",
           "period": "YSLM-722",
           "code": "YSLM",
@@ -3579,12 +3585,6 @@
           "period": "YSLM-704",
           "code": "YSLM",
           "number": "3424"
-        },
-        {
-          "date": "2026-12-01",
-          "period": "YSLM-703",
-          "code": "YSLM",
-          "number": "6266"
         }
       ]
     },
@@ -3594,6 +3594,12 @@
       "name": "Result Togel - Pasaran POLANDIA Terbaru - DANA100",
       "url": "https://dana100nl.com/draw-history?m=2748",
       "rows": [
+        {
+          "date": "2026-12-21",
+          "period": "POL-723",
+          "code": "POL",
+          "number": "8337"
+        },
         {
           "date": "2026-12-20",
           "period": "POL-722",
@@ -3707,12 +3713,6 @@
           "period": "POL-704",
           "code": "POL",
           "number": "4780"
-        },
-        {
-          "date": "2026-12-01",
-          "period": "POL-703",
-          "code": "POL",
-          "number": "2673"
         }
       ]
     },
@@ -3722,6 +3722,12 @@
       "name": "Result Togel - Pasaran OREGON 1 Terbaru - DANA100",
       "url": "https://dana100nl.com/draw-history?m=2750",
       "rows": [
+        {
+          "date": "2026-12-21",
+          "period": "OR1-722",
+          "code": "OR1",
+          "number": "1511"
+        },
         {
           "date": "2026-12-20",
           "period": "OR1-721",
@@ -3835,12 +3841,6 @@
           "period": "OR1-703",
           "code": "OR1",
           "number": "4522"
-        },
-        {
-          "date": "2026-12-01",
-          "period": "OR1-702",
-          "code": "OR1",
-          "number": "4004"
         }
       ]
     },
@@ -3850,6 +3850,12 @@
       "name": "Result Togel - Pasaran NEWCASTLE Terbaru - DANA100",
       "url": "https://dana100nl.com/draw-history?m=2751",
       "rows": [
+        {
+          "date": "2026-12-21",
+          "period": "NWC-722",
+          "code": "NWC",
+          "number": "1628"
+        },
         {
           "date": "2026-12-20",
           "period": "NWC-721",
@@ -3963,12 +3969,6 @@
           "period": "NWC-703",
           "code": "NWC",
           "number": "8582"
-        },
-        {
-          "date": "2026-12-01",
-          "period": "NWC-702",
-          "code": "NWC",
-          "number": "8370"
         }
       ]
     },
@@ -3978,6 +3978,12 @@
       "name": "Result Togel - Pasaran DETROIT Terbaru - DANA100",
       "url": "https://dana100nl.com/draw-history?m=2753",
       "rows": [
+        {
+          "date": "2026-12-21",
+          "period": "DET-723",
+          "code": "DET",
+          "number": "3739"
+        },
         {
           "date": "2026-12-20",
           "period": "DET-722",
@@ -4091,12 +4097,6 @@
           "period": "DET-704",
           "code": "DET",
           "number": "9810"
-        },
-        {
-          "date": "2026-12-01",
-          "period": "DET-703",
-          "code": "DET",
-          "number": "3927"
         }
       ]
     },
@@ -4106,6 +4106,12 @@
       "name": "Result Togel - Pasaran HAWAII Terbaru - DANA100",
       "url": "https://dana100nl.com/draw-history?m=2754",
       "rows": [
+        {
+          "date": "2026-12-21",
+          "period": "HWI-723",
+          "code": "HWI",
+          "number": "6330"
+        },
         {
           "date": "2026-12-20",
           "period": "HWI-722",
@@ -4219,12 +4225,6 @@
           "period": "HWI-704",
           "code": "HWI",
           "number": "4488"
-        },
-        {
-          "date": "2026-12-01",
-          "period": "HWI-703",
-          "code": "HWI",
-          "number": "3209"
         }
       ]
     },
@@ -4234,6 +4234,12 @@
       "name": "Result Togel - Pasaran GOLDCOAST Terbaru - DANA100",
       "url": "https://dana100nl.com/draw-history?m=2756",
       "rows": [
+        {
+          "date": "2026-12-21",
+          "period": "GDC-723",
+          "code": "GDC",
+          "number": "5319"
+        },
         {
           "date": "2026-12-20",
           "period": "GDC-722",
@@ -4347,12 +4353,6 @@
           "period": "GDC-704",
           "code": "GDC",
           "number": "6858"
-        },
-        {
-          "date": "2026-12-01",
-          "period": "GDC-703",
-          "code": "GDC",
-          "number": "4529"
         }
       ]
     },
@@ -4362,6 +4362,12 @@
       "name": "Result Togel - Pasaran GEORGIA EVE Terbaru - DANA100",
       "url": "https://dana100nl.com/draw-history?m=2757",
       "rows": [
+        {
+          "date": "2026-12-21",
+          "period": "GEOE-722",
+          "code": "GEOE",
+          "number": "0164"
+        },
         {
           "date": "2026-12-20",
           "period": "GEOE-721",
@@ -4475,12 +4481,6 @@
           "period": "GEOE-703",
           "code": "GEOE",
           "number": "0977"
-        },
-        {
-          "date": "2026-12-01",
-          "period": "GEOE-702",
-          "code": "GEOE",
-          "number": "1026"
         }
       ]
     },
@@ -4490,6 +4490,12 @@
       "name": "Result Togel - Pasaran OREGON 2 Terbaru - DANA100",
       "url": "https://dana100nl.com/draw-history?m=2759",
       "rows": [
+        {
+          "date": "2026-12-21",
+          "period": "OR2-722",
+          "code": "OR2",
+          "number": "3758"
+        },
         {
           "date": "2026-12-20",
           "period": "OR2-721",
@@ -4603,12 +4609,6 @@
           "period": "OR2-703",
           "code": "OR2",
           "number": "2387"
-        },
-        {
-          "date": "2026-12-01",
-          "period": "OR2-702",
-          "code": "OR2",
-          "number": "6793"
         }
       ]
     },
